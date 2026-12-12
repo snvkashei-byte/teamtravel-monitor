@@ -19,6 +19,7 @@ TOPIC_IDS = {
     "diadok": int(os.environ.get("TOPIC_DIADOK", "16")),
     "replies": int(os.environ.get("TOPIC_REPLIES", "23")),
     "crypto": int(os.environ.get("TOPIC_CRYPTO", "46")),
+    "captcha": int(os.environ.get("TOPIC_CAPTCHA", "269")),
 }
 
 CHATS = {
